@@ -31,7 +31,7 @@ class AboutScreen extends StatelessWidget {
                 Divider(),
                 SizedBox(height: 12),
                 Text(
-                  'Copyright by Nama_NPM',
+                  'Copyright by jajang nurjaman_24552011012',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
